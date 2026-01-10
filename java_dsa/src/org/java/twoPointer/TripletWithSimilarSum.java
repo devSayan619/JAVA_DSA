@@ -21,29 +21,19 @@ public class TripletWithSimilarSum
 		long ans = 0;
 		for(int i = 0; i<n-1;++i)
 		{
-			int j = i+1;
-			int k = n;
-			while(j<k)
+			int left = i+1;
+			int right = n;
+			while(left<right)
 			{
-				if(i>0 && arr[i]==arr[i-1])
+				long add = arr[i]+arr[left]+arr[right];
+				if(add>=sum)
 				{
-					continue;
+					right--;
 				}
 				else
 				{
-					long add = arr[i]+arr[j]+arr[k];
-					if(add<sum)
-					{
-						ans++;
-					}
-					if(add<sum)
-					{
-						k--;
-					}
-					else
-					{
-						j++;
-					}
+					ans +=(right-left);
+					left++;
 				}
 			}
 		}
