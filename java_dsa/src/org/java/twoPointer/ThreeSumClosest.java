@@ -10,9 +10,10 @@ public class ThreeSumClosest
 		// -8, -6, -5, -3
 		
 		//10,20,30,40,50,60,70,80,90
+		// [0,1,2]
 		// 2,5,6,7 target = 16
-		int[] arr = {2,5,6,7};
-		int target = 16;
+		int[] arr = {0,1,2};
+		int target = 3;
 		int ans = threeSumClosest(arr, target);
 		System.out.println(ans);
 	}
